@@ -1,0 +1,1 @@
+# nysol-mining rubygems
