@@ -2,6 +2,10 @@
 
 ### SIMPLE INSTALL
 
+gem install nysol-mining
+
+### SIMPLE INSTALL from source
+
 rake install
 
 or 
